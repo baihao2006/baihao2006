@@ -1,0 +1,24 @@
+{
+  "username": "baihao2006",
+  "display_name": "sodo",
+  "bio": "Building AI Agents, dev tools & fun side projects.",
+  "location_en": "Shanghai",
+  "location_zh": "上海",
+  "timezone_offset": 8,
+  "latitude": 31.2304,
+  "longitude": 121.4737,
+  "skills": [
+    "TypeScript",
+    "Python",
+    "Shell",
+    "AI Agents",
+    "Node.js"
+  ],
+  "featured_repo": "guard-destructive-ops",
+  "featured_repo_prefer_pinned": true,
+  "bilibili": {
+    "uid": "544645801",
+    "name": "sodo",
+    "url": "https://space.bilibili.com/544645801"
+  }
+}
