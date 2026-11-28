@@ -78,6 +78,29 @@ def strip_pacman_walls(inner_body: str) -> str:
     return re.sub(r"<rect\b[^>]*(?:/>|>\s*</rect>)", _filter_rect, inner_body)
 
 
+def preserve_contributions(inner_body: str) -> str:
+    """Keep every contribution cell permanently at its original green fill so Pac-Man never erases them."""
+    def _freeze_cell(match: re.Match[str]) -> str:
+        open_tag = match.group(1)
+        inner = match.group(2)
+        val_m = re.search(r'values="([^";]+)', inner)
+        if not val_m:
+            return match.group(0)
+        orig_color = val_m.group(1).strip()
+        if re.search(r'\bfill="[^"]*"', open_tag):
+            new_open = re.sub(r'\bfill="[^"]*"', f'fill="{orig_color}"', open_tag, count=1)
+        else:
+            new_open = open_tag[:-1] + f' fill="{orig_color}">'
+        return new_open[:-1] + "/>"
+
+    return re.sub(
+        r'(<rect\b[^>]*\bid="c-[^"]*"[^>]*>)(.*?)</rect>',
+        _freeze_cell,
+        inner_body,
+        flags=re.DOTALL,
+    )
+
+
 def render_pixel_pets(floor_y: float, t: dict[str, str]) -> str:
     """Render pixel-exact Gemini (purple cat) & Claude (terracotta Clawd) standing on floor_y."""
     u = 2.4  # crisp pixel unit
@@ -166,8 +189,9 @@ def wrap_svg(raw_svg: str, theme_name: str) -> str:
         inner_body,
         count=1,
     )
-    # Remove Pac-Man maze wall obstacles for a clean minimalist contribution grid
+    # Remove Pac-Man maze wall obstacles and keep contribution cells permanently intact
     inner_body = strip_pacman_walls(inner_body)
+    inner_body = preserve_contributions(inner_body)
 
     outer_w = 880
     pad_x = 20
