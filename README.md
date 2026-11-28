@@ -2,6 +2,14 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=1800&color=3FB950&center=true&vCenter=true&width=360&height=40&lines=Hello%2C+World!">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=1800&color=1A7F37&center=true&vCenter=true&width=360&height=40&lines=Hello%2C+World!">
+    <img alt="Hello World typing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=1800&color=3FB950&center=true&vCenter=true&width=360&height=40&lines=Hello%2C+World!">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baihao2006/baihao2006/output/row1-hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/baihao2006/baihao2006/output/row1-hero-light.svg">
     <img alt="sodo profile card" src="https://raw.githubusercontent.com/baihao2006/baihao2006/output/row1-hero-dark.svg" width="98%">

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import base64
 import html
 import json
 import os
@@ -919,19 +920,29 @@ def weather_icon_svg(kind: str, cx: float, cy: float, t: dict[str, str]) -> str:
     )
 
 
-def render_row1_hero(cfg: dict[str, Any], stats: dict[str, Any], theme_name: str) -> str:
-    """Row 1 (880x168): Left Identity Card (574px) + 12px gap + Right Shanghai Live Card (292px)."""
-    t = THEMES[theme_name]
-    w, h = 880, 168
+def load_asset_data_uri(rel_path: str) -> str:
+    p = ROOT_DIR / rel_path
+    if not p.exists():
+        return ""
+    raw = p.read_bytes()
+    b64 = base64.b64encode(raw).decode("ascii")
+    mime = "image/png" if p.suffix.lower() == ".png" else "image/webp"
+    return f"data:{mime};base64,{b64}"
 
-    # Skill pills layout
+
+def render_row1_hero(cfg: dict[str, Any], stats: dict[str, Any], theme_name: str) -> str:
+    """Row 1 (880x184): Left Identity + DeepSeek-chan (574px) + 12px gap + Right Shanghai Live Card (292px)."""
+    t = THEMES[theme_name]
+    w, h = 880, 184
+
+    # Skill pills layout (keep clean clearance on right for DeepSeek-chan illustration)
     pills_svg: list[str] = []
     px = 26.0
-    py = 122.0
+    py = 136.0
     for skill in cfg.get("skills", [])[:6]:
         label = str(skill)
-        pw = max(56.0, round(visual_units(label) * 7.2 + 22.0))
-        if px + pw > 552:
+        pw = max(54.0, round(visual_units(label) * 7.0 + 20.0))
+        if px + pw > 416:
             break
         pills_svg.append(
             f'<rect x="{px:.1f}" y="{py:.1f}" width="{pw:.1f}" height="24" rx="6" '
@@ -940,12 +951,24 @@ def render_row1_hero(cfg: dict[str, Any], stats: dict[str, Any], theme_name: str
             f'font-family="{FONT_MONO}" font-size="11.5" font-weight="500" '
             f'fill="{t["muted"]}">{esc(label)}</text>'
         )
-        px += pw + 8.0
+        px += pw + 7.0
+
+    # Optional DeepSeek-chan transparent cutout art on the right side of Left Card
+    art_uri = load_asset_data_uri(cfg.get("hero_art", "assets/deepseek-chan.png"))
+    art_svg = ""
+    if art_uri:
+        glow_opacity = "0.14" if theme_name == "dark" else "0.08"
+        art_svg = f"""
+  <g clip-path="url(#hero-left-clip)">
+    <ellipse cx="498" cy="112" rx="76" ry="72" fill="#4d6bfe" fill-opacity="{glow_opacity}"/>
+    <image href="{art_uri}" x="424" y="8" width="144" height="175" preserveAspectRatio="xMidYMax meet"/>
+    <rect x="412" y="164" width="164" height="20" fill="url(#hero-art-fade)"/>
+  </g>"""
 
     # Right card: Shanghai weather + streak + 14-day sparkline
     rx = 587.5
     weather = stats["weather"]
-    icon_svg = weather_icon_svg(weather["icon"], rx + 33, 66, t)
+    icon_svg = weather_icon_svg(weather["icon"], rx + 33, 72, t)
     temp_text = weather["temp"]
     wlabel = weather["label"]
     temp_offset = round(visual_units(temp_text) * 14.2) + 8
@@ -955,8 +978,8 @@ def render_row1_hero(cfg: dict[str, Any], stats: dict[str, Any], theme_name: str
     max_c = max(last_14) if any(last_14) else 1
     bars_svg: list[str] = []
     bar_x0 = rx + 146.0
-    bar_bottom = 148.0
-    bar_max_h = 28.0
+    bar_bottom = 160.0
+    bar_max_h = 30.0
     for idx, cnt in enumerate(last_14):
         bx = bar_x0 + idx * 8.5
         if cnt > 0:
@@ -977,6 +1000,15 @@ def render_row1_hero(cfg: dict[str, Any], stats: dict[str, Any], theme_name: str
     handle_x = 26 + name_w + 14
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
+  <defs>
+    <clipPath id="hero-left-clip">
+      <rect x="1" y="1" width="573" height="{h - 2}" rx="11.5"/>
+    </clipPath>
+    <linearGradient id="hero-art-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="{t['card_bg']}" stop-opacity="0"/>
+      <stop offset="100%" stop-color="{t['card_bg']}" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
   <style>
     @keyframes breathe {{
       0%, 100% {{ opacity: 1; }}
@@ -986,30 +1018,32 @@ def render_row1_hero(cfg: dict[str, Any], stats: dict[str, Any], theme_name: str
   </style>
 
   <!-- Left Card: Identity -->
-  {card_shell(0.5, 0.5, 574, 167, t)}
-  <circle cx="30" cy="28" r="3.5" fill="{t['green']}" class="dot-live"/>
-  <text x="41" y="32" font-family="{FONT_MONO}" font-size="11.5" fill="{t['muted']}">{esc(cfg.get('location_en', 'Shanghai'))} · {esc(stats['tz_label'])}</text>
+  {card_shell(0.5, 0.5, 574, h - 1, t)}
+  {art_svg}
 
-  <text x="26" y="72" font-family="{FONT_SANS}" font-size="28" font-weight="700" letter-spacing="-0.4" fill="{t['text_strong']}">{esc(display_name)}</text>
-  <text x="{handle_x}" y="71" font-family="{FONT_MONO}" font-size="13.5" fill="{t['faint']}">@{esc(cfg['username'])}</text>
+  <circle cx="30" cy="30" r="3.5" fill="{t['green']}" class="dot-live"/>
+  <text x="41" y="34" font-family="{FONT_MONO}" font-size="11.5" fill="{t['muted']}">{esc(cfg.get('location_en', 'Shanghai'))} · {esc(stats['tz_label'])}</text>
 
-  <text x="26" y="100" font-family="{FONT_SANS}" font-size="13.5" fill="{t['muted']}">{esc(truncate_visual(cfg.get('bio', ''), 68))}</text>
+  <text x="26" y="78" font-family="{FONT_SANS}" font-size="28" font-weight="700" letter-spacing="-0.4" fill="{t['text_strong']}">{esc(display_name)}</text>
+  <text x="{handle_x}" y="77" font-family="{FONT_MONO}" font-size="13.5" fill="{t['faint']}">@{esc(cfg['username'])}</text>
+
+  <text x="26" y="108" font-family="{FONT_SANS}" font-size="13" fill="{t['muted']}">{esc(truncate_visual(cfg.get('bio', ''), 52))}</text>
 
   {"".join(pills_svg)}
 
   <!-- Right Card: Shanghai Live Status -->
-  {card_shell(rx, 0.5, 292, 167, t)}
-  <text x="{rx + 22:.1f}" y="31" font-family="{FONT_SANS}" font-size="12" font-weight="600" fill="{t['muted']}">{esc(cfg.get('location_zh', '上海'))}</text>
-  <text x="{rx + 270:.1f}" y="31" text-anchor="end" font-family="{FONT_MONO}" font-size="11.5" fill="{t['faint']}">{esc(stats['updated_time'])}</text>
+  {card_shell(rx, 0.5, 292, h - 1, t)}
+  <text x="{rx + 22:.1f}" y="33" font-family="{FONT_SANS}" font-size="12" font-weight="600" fill="{t['muted']}">{esc(cfg.get('location_zh', '上海'))}</text>
+  <text x="{rx + 270:.1f}" y="33" text-anchor="end" font-family="{FONT_MONO}" font-size="11.5" fill="{t['faint']}">{esc(stats['updated_time'])}</text>
 
   {icon_svg}
-  <text x="{rx + 56:.1f}" y="74" font-family="{FONT_SANS}" font-size="25" font-weight="700" letter-spacing="-0.4" fill="{t['text_strong']}">{esc(temp_text)}</text>
-  <text x="{rx + 56 + temp_offset:.1f}" y="73" font-family="{FONT_SANS}" font-size="13" fill="{t['muted']}">{esc(wlabel)}</text>
+  <text x="{rx + 56:.1f}" y="80" font-family="{FONT_SANS}" font-size="25" font-weight="700" letter-spacing="-0.4" fill="{t['text_strong']}">{esc(temp_text)}</text>
+  <text x="{rx + 56 + temp_offset:.1f}" y="79" font-family="{FONT_SANS}" font-size="13" fill="{t['muted']}">{esc(wlabel)}</text>
 
-  <line x1="{rx + 22:.1f}" y1="100" x2="{rx + 270:.1f}" y2="100" stroke="{t['divider']}" stroke-width="1"/>
+  <line x1="{rx + 22:.1f}" y1="108" x2="{rx + 270:.1f}" y2="108" stroke="{t['divider']}" stroke-width="1"/>
 
-  <text x="{rx + 22:.1f}" y="122" font-family="{FONT_SANS}" font-size="11" fill="{t['faint']}">连续提交</text>
-  <text x="{rx + 22:.1f}" y="147" font-family="{FONT_MONO}" font-size="18" font-weight="700" fill="{t['text_strong']}">{stats['streak']}<tspan font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{t['muted']}" dx="4">天</tspan></text>
+  <text x="{rx + 22:.1f}" y="132" font-family="{FONT_SANS}" font-size="11" fill="{t['faint']}">连续提交</text>
+  <text x="{rx + 22:.1f}" y="159" font-family="{FONT_MONO}" font-size="18" font-weight="700" fill="{t['text_strong']}">{stats['streak']}<tspan font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{t['muted']}" dx="4">天</tspan></text>
 
   {"".join(bars_svg)}
 </svg>

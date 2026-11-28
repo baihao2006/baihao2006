@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - config.json
+      - assets/**
       - scripts/**
       - .github/workflows/bento.yml
 

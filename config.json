@@ -14,6 +14,7 @@
     "AI Agents",
     "Node.js"
   ],
+  "hero_art": "assets/deepseek-chan.png",
   "featured_repo": "guard-destructive-ops",
   "featured_repo_prefer_pinned": true,
   "bilibili": {
