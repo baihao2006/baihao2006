@@ -18,9 +18,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baihao2006/baihao2006/output/row2-arcade-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/baihao2006/baihao2006/output/row2-arcade-light.svg">
-    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/baihao2006/baihao2006/output/row2-arcade-dark.svg" width="98%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baihao2006/baihao2006/magpie-heatmap/heatmap-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/baihao2006/baihao2006/magpie-heatmap/heatmap-light.svg">
+    <img alt="Magpie token usage heatmap" src="https://raw.githubusercontent.com/baihao2006/baihao2006/magpie-heatmap/heatmap-dark.svg" width="98%">
   </picture>
 </p>
 
