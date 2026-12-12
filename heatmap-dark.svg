@@ -1,0 +1,438 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="249" viewBox="0 0 880 249" fill="none" role="img" aria-label="Token 用量热力图 (2025-12-08 - 2026-12-12)">
+  <title>Token 用量热力图 (2025-12-08 - 2026-12-12)</title>
+  <rect x="0.5" y="0.5" width="879" height="248" rx="12" fill="#0f131a" stroke="#262c36" stroke-width="1"/>
+  <line x1="12.5" y1="1.25" x2="867.5" y2="1.25" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <rect x="22" y="16.5" width="3" height="14" rx="1.5" fill="#a5b4fc"/>
+  <text x="33" y="28.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">Token 用量热力图</text>
+  <text x="155.4" y="28" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#656d76">53W</text>
+  <text x="858" y="28.5" text-anchor="end" font-size="11" letter-spacing="-0.1"><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="600" fill="#f0f6fc">8.75B</tspan><tspan font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" fill="#8b949e"> Tokens</tspan><tspan fill="#656d76">  ·  </tspan><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="600" fill="#f0f6fc">62</tspan><tspan font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" fill="#8b949e"> 天活跃</tspan><tspan fill="#656d76">  ·  </tspan><tspan font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" fill="#8b949e">峰值 </tspan><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="600" fill="#f0f6fc">1.05B</tspan></text>
+  <line x1="22" y1="46" x2="858" y2="46" stroke="#21262d" stroke-width="1"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">
+    <text x="58" y="65">12月</text>
+    <text x="118.59" y="65">1月</text>
+    <text x="179.18" y="65">2月</text>
+    <text x="239.78" y="65">3月</text>
+    <text x="315.52" y="65">4月</text>
+    <text x="376.11" y="65">5月</text>
+    <text x="436.7" y="65">6月</text>
+    <text x="512.44" y="65">7月</text>
+    <text x="573.04" y="65">8月</text>
+    <text x="648.78" y="65">9月</text>
+    <text x="709.37" y="65">10月</text>
+    <text x="769.96" y="65">11月</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">
+    <text x="22" y="82.55">周一</text>
+    <text x="22" y="112.85">周三</text>
+    <text x="22" y="143.14">周五</text>
+    <text x="22" y="173.44">周日</text>
+  </g>
+  <g>
+    <rect x="58" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-08 · 无用量</title></rect>
+    <rect x="58" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-09 · 无用量</title></rect>
+    <rect x="58" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-10 · 无用量</title></rect>
+    <rect x="58" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-11 · 无用量</title></rect>
+    <rect x="58" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-12 · 无用量</title></rect>
+    <rect x="58" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-13 · 无用量</title></rect>
+    <rect x="58" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-14 · 无用量</title></rect>
+    <rect x="73.15" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-15 · 无用量</title></rect>
+    <rect x="73.15" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-16 · 无用量</title></rect>
+    <rect x="73.15" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-17 · 无用量</title></rect>
+    <rect x="73.15" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-18 · 无用量</title></rect>
+    <rect x="73.15" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-19 · 无用量</title></rect>
+    <rect x="73.15" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-20 · 无用量</title></rect>
+    <rect x="73.15" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-21 · 无用量</title></rect>
+    <rect x="88.3" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-22 · 无用量</title></rect>
+    <rect x="88.3" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-23 · 无用量</title></rect>
+    <rect x="88.3" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-24 · 无用量</title></rect>
+    <rect x="88.3" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-25 · 无用量</title></rect>
+    <rect x="88.3" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-26 · 无用量</title></rect>
+    <rect x="88.3" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-27 · 无用量</title></rect>
+    <rect x="88.3" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-28 · 无用量</title></rect>
+    <rect x="103.44" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-29 · 无用量</title></rect>
+    <rect x="103.44" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-30 · 无用量</title></rect>
+    <rect x="103.44" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2025-12-31 · 无用量</title></rect>
+    <rect x="103.44" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-01 · 无用量</title></rect>
+    <rect x="103.44" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-02 · 无用量</title></rect>
+    <rect x="103.44" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-03 · 无用量</title></rect>
+    <rect x="103.44" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-04 · 无用量</title></rect>
+    <rect x="118.59" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-05 · 无用量</title></rect>
+    <rect x="118.59" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-06 · 无用量</title></rect>
+    <rect x="118.59" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-07 · 无用量</title></rect>
+    <rect x="118.59" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-08 · 无用量</title></rect>
+    <rect x="118.59" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-09 · 无用量</title></rect>
+    <rect x="118.59" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-10 · 无用量</title></rect>
+    <rect x="118.59" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-11 · 无用量</title></rect>
+    <rect x="133.74" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-12 · 无用量</title></rect>
+    <rect x="133.74" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-13 · 无用量</title></rect>
+    <rect x="133.74" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-14 · 无用量</title></rect>
+    <rect x="133.74" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-15 · 无用量</title></rect>
+    <rect x="133.74" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-16 · 无用量</title></rect>
+    <rect x="133.74" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-17 · 无用量</title></rect>
+    <rect x="133.74" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-18 · 无用量</title></rect>
+    <rect x="148.89" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-19 · 无用量</title></rect>
+    <rect x="148.89" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-20 · 无用量</title></rect>
+    <rect x="148.89" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-21 · 无用量</title></rect>
+    <rect x="148.89" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-22 · 无用量</title></rect>
+    <rect x="148.89" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-23 · 无用量</title></rect>
+    <rect x="148.89" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-24 · 无用量</title></rect>
+    <rect x="148.89" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-25 · 无用量</title></rect>
+    <rect x="164.04" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-26 · 无用量</title></rect>
+    <rect x="164.04" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-27 · 无用量</title></rect>
+    <rect x="164.04" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-28 · 无用量</title></rect>
+    <rect x="164.04" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-29 · 无用量</title></rect>
+    <rect x="164.04" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-30 · 无用量</title></rect>
+    <rect x="164.04" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-01-31 · 无用量</title></rect>
+    <rect x="164.04" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-01 · 无用量</title></rect>
+    <rect x="179.18" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-02 · 无用量</title></rect>
+    <rect x="179.18" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-03 · 无用量</title></rect>
+    <rect x="179.18" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-04 · 无用量</title></rect>
+    <rect x="179.18" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-05 · 无用量</title></rect>
+    <rect x="179.18" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-06 · 无用量</title></rect>
+    <rect x="179.18" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-07 · 无用量</title></rect>
+    <rect x="179.18" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-08 · 无用量</title></rect>
+    <rect x="194.33" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-09 · 无用量</title></rect>
+    <rect x="194.33" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-10 · 无用量</title></rect>
+    <rect x="194.33" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-11 · 无用量</title></rect>
+    <rect x="194.33" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-12 · 无用量</title></rect>
+    <rect x="194.33" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-13 · 无用量</title></rect>
+    <rect x="194.33" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-14 · 无用量</title></rect>
+    <rect x="194.33" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-15 · 无用量</title></rect>
+    <rect x="209.48" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-16 · 无用量</title></rect>
+    <rect x="209.48" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-17 · 无用量</title></rect>
+    <rect x="209.48" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-18 · 无用量</title></rect>
+    <rect x="209.48" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-19 · 无用量</title></rect>
+    <rect x="209.48" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-20 · 无用量</title></rect>
+    <rect x="209.48" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-21 · 无用量</title></rect>
+    <rect x="209.48" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-22 · 无用量</title></rect>
+    <rect x="224.63" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-23 · 无用量</title></rect>
+    <rect x="224.63" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-24 · 无用量</title></rect>
+    <rect x="224.63" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-25 · 无用量</title></rect>
+    <rect x="224.63" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-26 · 无用量</title></rect>
+    <rect x="224.63" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-27 · 无用量</title></rect>
+    <rect x="224.63" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-02-28 · 无用量</title></rect>
+    <rect x="224.63" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-01 · 无用量</title></rect>
+    <rect x="239.78" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-02 · 无用量</title></rect>
+    <rect x="239.78" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-03 · 无用量</title></rect>
+    <rect x="239.78" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-04 · 无用量</title></rect>
+    <rect x="239.78" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-05 · 无用量</title></rect>
+    <rect x="239.78" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-06 · 无用量</title></rect>
+    <rect x="239.78" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-07 · 无用量</title></rect>
+    <rect x="239.78" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-08 · 无用量</title></rect>
+    <rect x="254.93" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-09 · 无用量</title></rect>
+    <rect x="254.93" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-10 · 无用量</title></rect>
+    <rect x="254.93" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-11 · 无用量</title></rect>
+    <rect x="254.93" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-12 · 无用量</title></rect>
+    <rect x="254.93" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-13 · 无用量</title></rect>
+    <rect x="254.93" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-14 · 无用量</title></rect>
+    <rect x="254.93" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-15 · 无用量</title></rect>
+    <rect x="270.07" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-16 · 无用量</title></rect>
+    <rect x="270.07" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-17 · 无用量</title></rect>
+    <rect x="270.07" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-18 · 无用量</title></rect>
+    <rect x="270.07" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-19 · 无用量</title></rect>
+    <rect x="270.07" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-20 · 无用量</title></rect>
+    <rect x="270.07" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-21 · 无用量</title></rect>
+    <rect x="270.07" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-22 · 无用量</title></rect>
+    <rect x="285.22" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-23 · 无用量</title></rect>
+    <rect x="285.22" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-24 · 无用量</title></rect>
+    <rect x="285.22" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-25 · 无用量</title></rect>
+    <rect x="285.22" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-26 · 无用量</title></rect>
+    <rect x="285.22" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-27 · 无用量</title></rect>
+    <rect x="285.22" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-28 · 无用量</title></rect>
+    <rect x="285.22" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-29 · 无用量</title></rect>
+    <rect x="300.37" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-30 · 无用量</title></rect>
+    <rect x="300.37" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-03-31 · 无用量</title></rect>
+    <rect x="300.37" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-01 · 无用量</title></rect>
+    <rect x="300.37" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-02 · 无用量</title></rect>
+    <rect x="300.37" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-03 · 无用量</title></rect>
+    <rect x="300.37" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-04 · 无用量</title></rect>
+    <rect x="300.37" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-05 · 无用量</title></rect>
+    <rect x="315.52" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-06 · 无用量</title></rect>
+    <rect x="315.52" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-07 · 无用量</title></rect>
+    <rect x="315.52" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-08 · 无用量</title></rect>
+    <rect x="315.52" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-09 · 无用量</title></rect>
+    <rect x="315.52" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-10 · 无用量</title></rect>
+    <rect x="315.52" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-11 · 无用量</title></rect>
+    <rect x="315.52" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-12 · 无用量</title></rect>
+    <rect x="330.67" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-13 · 无用量</title></rect>
+    <rect x="330.67" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-14 · 无用量</title></rect>
+    <rect x="330.67" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-15 · 无用量</title></rect>
+    <rect x="330.67" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-16 · 无用量</title></rect>
+    <rect x="330.67" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-17 · 无用量</title></rect>
+    <rect x="330.67" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-18 · 无用量</title></rect>
+    <rect x="330.67" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-19 · 无用量</title></rect>
+    <rect x="345.81" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-20 · 无用量</title></rect>
+    <rect x="345.81" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-21 · 无用量</title></rect>
+    <rect x="345.81" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-22 · 无用量</title></rect>
+    <rect x="345.81" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-23 · 无用量</title></rect>
+    <rect x="345.81" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-24 · 无用量</title></rect>
+    <rect x="345.81" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-25 · 无用量</title></rect>
+    <rect x="345.81" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-26 · 无用量</title></rect>
+    <rect x="360.96" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-27 · 无用量</title></rect>
+    <rect x="360.96" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-28 · 无用量</title></rect>
+    <rect x="360.96" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-29 · 无用量</title></rect>
+    <rect x="360.96" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-04-30 · 无用量</title></rect>
+    <rect x="360.96" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-01 · 无用量</title></rect>
+    <rect x="360.96" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-02 · 无用量</title></rect>
+    <rect x="360.96" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-03 · 无用量</title></rect>
+    <rect x="376.11" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-04 · 无用量</title></rect>
+    <rect x="376.11" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-05 · 无用量</title></rect>
+    <rect x="376.11" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-06 · 无用量</title></rect>
+    <rect x="376.11" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-07 · 无用量</title></rect>
+    <rect x="376.11" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-08 · 无用量</title></rect>
+    <rect x="376.11" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-09 · 无用量</title></rect>
+    <rect x="376.11" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-10 · 无用量</title></rect>
+    <rect x="391.26" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-11 · 无用量</title></rect>
+    <rect x="391.26" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-12 · 无用量</title></rect>
+    <rect x="391.26" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-13 · 无用量</title></rect>
+    <rect x="391.26" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-14 · 无用量</title></rect>
+    <rect x="391.26" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-15 · 无用量</title></rect>
+    <rect x="391.26" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-16 · 无用量</title></rect>
+    <rect x="391.26" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-17 · 无用量</title></rect>
+    <rect x="406.41" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-18 · 无用量</title></rect>
+    <rect x="406.41" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-19 · 无用量</title></rect>
+    <rect x="406.41" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-20 · 无用量</title></rect>
+    <rect x="406.41" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-21 · 无用量</title></rect>
+    <rect x="406.41" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-22 · 无用量</title></rect>
+    <rect x="406.41" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-23 · 无用量</title></rect>
+    <rect x="406.41" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-24 · 无用量</title></rect>
+    <rect x="421.55" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-25 · 无用量</title></rect>
+    <rect x="421.55" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-26 · 无用量</title></rect>
+    <rect x="421.55" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-27 · 无用量</title></rect>
+    <rect x="421.55" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-28 · 无用量</title></rect>
+    <rect x="421.55" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-29 · 无用量</title></rect>
+    <rect x="421.55" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-30 · 无用量</title></rect>
+    <rect x="421.55" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-05-31 · 无用量</title></rect>
+    <rect x="436.7" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-01 · 无用量</title></rect>
+    <rect x="436.7" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-02 · 无用量</title></rect>
+    <rect x="436.7" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-03 · 无用量</title></rect>
+    <rect x="436.7" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-04 · 无用量</title></rect>
+    <rect x="436.7" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-05 · 无用量</title></rect>
+    <rect x="436.7" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-06 · 无用量</title></rect>
+    <rect x="436.7" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-07 · 无用量</title></rect>
+    <rect x="451.85" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-08 · 无用量</title></rect>
+    <rect x="451.85" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-09 · 无用量</title></rect>
+    <rect x="451.85" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-10 · 无用量</title></rect>
+    <rect x="451.85" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-11 · 无用量</title></rect>
+    <rect x="451.85" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-12 · 无用量</title></rect>
+    <rect x="451.85" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-13 · 无用量</title></rect>
+    <rect x="451.85" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-14 · 无用量</title></rect>
+    <rect x="467" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-15 · 无用量</title></rect>
+    <rect x="467" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-16 · 无用量</title></rect>
+    <rect x="467" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-17 · 无用量</title></rect>
+    <rect x="467" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-18 · 无用量</title></rect>
+    <rect x="467" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-19 · 无用量</title></rect>
+    <rect x="467" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-20 · 无用量</title></rect>
+    <rect x="467" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-21 · 无用量</title></rect>
+    <rect x="482.15" y="73" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-06-22 · 113K tokens</title></rect>
+    <rect x="482.15" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-23 · 无用量</title></rect>
+    <rect x="482.15" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-24 · 无用量</title></rect>
+    <rect x="482.15" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-25 · 无用量</title></rect>
+    <rect x="482.15" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-26 · 无用量</title></rect>
+    <rect x="482.15" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-27 · 无用量</title></rect>
+    <rect x="482.15" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-28 · 无用量</title></rect>
+    <rect x="497.3" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-29 · 无用量</title></rect>
+    <rect x="497.3" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-06-30 · 无用量</title></rect>
+    <rect x="497.3" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-01 · 无用量</title></rect>
+    <rect x="497.3" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-02 · 无用量</title></rect>
+    <rect x="497.3" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-03 · 无用量</title></rect>
+    <rect x="497.3" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-04 · 无用量</title></rect>
+    <rect x="497.3" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-05 · 无用量</title></rect>
+    <rect x="512.44" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-06 · 无用量</title></rect>
+    <rect x="512.44" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-07 · 无用量</title></rect>
+    <rect x="512.44" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-08 · 无用量</title></rect>
+    <rect x="512.44" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-09 · 无用量</title></rect>
+    <rect x="512.44" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-10 · 无用量</title></rect>
+    <rect x="512.44" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-11 · 无用量</title></rect>
+    <rect x="512.44" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-12 · 无用量</title></rect>
+    <rect x="527.59" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-13 · 无用量</title></rect>
+    <rect x="527.59" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-14 · 无用量</title></rect>
+    <rect x="527.59" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-15 · 无用量</title></rect>
+    <rect x="527.59" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-16 · 无用量</title></rect>
+    <rect x="527.59" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-17 · 无用量</title></rect>
+    <rect x="527.59" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-18 · 无用量</title></rect>
+    <rect x="527.59" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-19 · 无用量</title></rect>
+    <rect x="542.74" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-20 · 无用量</title></rect>
+    <rect x="542.74" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-21 · 无用量</title></rect>
+    <rect x="542.74" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-22 · 无用量</title></rect>
+    <rect x="542.74" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-23 · 无用量</title></rect>
+    <rect x="542.74" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-24 · 无用量</title></rect>
+    <rect x="542.74" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-25 · 无用量</title></rect>
+    <rect x="542.74" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-26 · 无用量</title></rect>
+    <rect x="557.89" y="73" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-07-27 · 30.4K tokens</title></rect>
+    <rect x="557.89" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-28 · 无用量</title></rect>
+    <rect x="557.89" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-29 · 无用量</title></rect>
+    <rect x="557.89" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-30 · 无用量</title></rect>
+    <rect x="557.89" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-07-31 · 无用量</title></rect>
+    <rect x="557.89" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-01 · 无用量</title></rect>
+    <rect x="557.89" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-02 · 无用量</title></rect>
+    <rect x="573.04" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-03 · 无用量</title></rect>
+    <rect x="573.04" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-04 · 无用量</title></rect>
+    <rect x="573.04" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-05 · 无用量</title></rect>
+    <rect x="573.04" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-06 · 无用量</title></rect>
+    <rect x="573.04" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-07 · 无用量</title></rect>
+    <rect x="573.04" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-08 · 无用量</title></rect>
+    <rect x="573.04" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-09 · 无用量</title></rect>
+    <rect x="588.18" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-10 · 无用量</title></rect>
+    <rect x="588.18" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-11 · 无用量</title></rect>
+    <rect x="588.18" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-12 · 无用量</title></rect>
+    <rect x="588.18" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-13 · 无用量</title></rect>
+    <rect x="588.18" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-14 · 无用量</title></rect>
+    <rect x="588.18" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-15 · 无用量</title></rect>
+    <rect x="588.18" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-16 · 无用量</title></rect>
+    <rect x="603.33" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-17 · 无用量</title></rect>
+    <rect x="603.33" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-18 · 无用量</title></rect>
+    <rect x="603.33" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-19 · 无用量</title></rect>
+    <rect x="603.33" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-20 · 无用量</title></rect>
+    <rect x="603.33" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-21 · 无用量</title></rect>
+    <rect x="603.33" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-22 · 无用量</title></rect>
+    <rect x="603.33" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-23 · 无用量</title></rect>
+    <rect x="618.48" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-24 · 无用量</title></rect>
+    <rect x="618.48" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-25 · 无用量</title></rect>
+    <rect x="618.48" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-26 · 无用量</title></rect>
+    <rect x="618.48" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-27 · 无用量</title></rect>
+    <rect x="618.48" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-28 · 无用量</title></rect>
+    <rect x="618.48" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-29 · 无用量</title></rect>
+    <rect x="618.48" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-30 · 无用量</title></rect>
+    <rect x="633.63" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-08-31 · 无用量</title></rect>
+    <rect x="633.63" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-01 · 无用量</title></rect>
+    <rect x="633.63" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-02 · 无用量</title></rect>
+    <rect x="633.63" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-03 · 无用量</title></rect>
+    <rect x="633.63" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-04 · 无用量</title></rect>
+    <rect x="633.63" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-05 · 无用量</title></rect>
+    <rect x="633.63" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-06 · 无用量</title></rect>
+    <rect x="648.78" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-07 · 无用量</title></rect>
+    <rect x="648.78" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-08 · 无用量</title></rect>
+    <rect x="648.78" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-09 · 无用量</title></rect>
+    <rect x="648.78" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-10 · 无用量</title></rect>
+    <rect x="648.78" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-09-11 · 214K tokens</title></rect>
+    <rect x="648.78" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-12 · 无用量</title></rect>
+    <rect x="648.78" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-13 · 无用量</title></rect>
+    <rect x="663.92" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-14 · 无用量</title></rect>
+    <rect x="663.92" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-15 · 无用量</title></rect>
+    <rect x="663.92" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-16 · 无用量</title></rect>
+    <rect x="663.92" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-17 · 无用量</title></rect>
+    <rect x="663.92" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-18 · 无用量</title></rect>
+    <rect x="663.92" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-19 · 无用量</title></rect>
+    <rect x="663.92" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-20 · 无用量</title></rect>
+    <rect x="679.07" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-21 · 无用量</title></rect>
+    <rect x="679.07" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-22 · 无用量</title></rect>
+    <rect x="679.07" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-23 · 无用量</title></rect>
+    <rect x="679.07" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-09-24 · 7.14M tokens</title></rect>
+    <rect x="679.07" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-09-25 · 2.88M tokens</title></rect>
+    <rect x="679.07" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-26 · 无用量</title></rect>
+    <rect x="679.07" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-27 · 无用量</title></rect>
+    <rect x="694.22" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-28 · 无用量</title></rect>
+    <rect x="694.22" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-29 · 无用量</title></rect>
+    <rect x="694.22" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-09-30 · 无用量</title></rect>
+    <rect x="694.22" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-01 · 无用量</title></rect>
+    <rect x="694.22" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-02 · 无用量</title></rect>
+    <rect x="694.22" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-03 · 无用量</title></rect>
+    <rect x="694.22" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-10-04 · 15.7M tokens</title></rect>
+    <rect x="709.37" y="73" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-10-05 · 83.8M tokens</title></rect>
+    <rect x="709.37" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-06 · 无用量</title></rect>
+    <rect x="709.37" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-07 · 无用量</title></rect>
+    <rect x="709.37" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-08 · 无用量</title></rect>
+    <rect x="709.37" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-09 · 无用量</title></rect>
+    <rect x="709.37" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-10 · 无用量</title></rect>
+    <rect x="709.37" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-11 · 无用量</title></rect>
+    <rect x="724.52" y="73" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-10-12 · 275M tokens</title></rect>
+    <rect x="724.52" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-13 · 无用量</title></rect>
+    <rect x="724.52" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-14 · 无用量</title></rect>
+    <rect x="724.52" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-10-15 · 无用量</title></rect>
+    <rect x="724.52" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-10-16 · 2.92M tokens</title></rect>
+    <rect x="724.52" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-10-17 · 270M tokens</title></rect>
+    <rect x="724.52" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-10-18 · 565M tokens</title></rect>
+    <rect x="739.67" y="73" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-10-19 · 742M tokens</title></rect>
+    <rect x="739.67" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-10-20 · 839M tokens</title></rect>
+    <rect x="739.67" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-10-21 · 431M tokens</title></rect>
+    <rect x="739.67" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-10-22 · 1.05B tokens</title></rect>
+    <rect x="739.67" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-10-23 · 112M tokens</title></rect>
+    <rect x="739.67" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-10-24 · 123M tokens</title></rect>
+    <rect x="739.67" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-10-25 · 8.8M tokens</title></rect>
+    <rect x="754.81" y="73" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-10-26 · 46.8M tokens</title></rect>
+    <rect x="754.81" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-10-27 · 147M tokens</title></rect>
+    <rect x="754.81" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-10-28 · 254M tokens</title></rect>
+    <rect x="754.81" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-10-29 · 31.8M tokens</title></rect>
+    <rect x="754.81" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-10-30 · 73.3M tokens</title></rect>
+    <rect x="754.81" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-10-31 · 106M tokens</title></rect>
+    <rect x="754.81" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-11-01 · 无用量</title></rect>
+    <rect x="769.96" y="73" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-11-02 · 无用量</title></rect>
+    <rect x="769.96" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-11-03 · 27.1M tokens</title></rect>
+    <rect x="769.96" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-11-04 · 36.6M tokens</title></rect>
+    <rect x="769.96" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-11-05 · 无用量</title></rect>
+    <rect x="769.96" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-11-06 · 63.6M tokens</title></rect>
+    <rect x="769.96" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-11-07 · 227M tokens</title></rect>
+    <rect x="769.96" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-11-08 · 81.6M tokens</title></rect>
+    <rect x="785.11" y="73" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-11-09 · 11.7M tokens</title></rect>
+    <rect x="785.11" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-11-10 · 43M tokens</title></rect>
+    <rect x="785.11" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-11-11 · 637K tokens</title></rect>
+    <rect x="785.11" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-11-12 · 1.77M tokens</title></rect>
+    <rect x="785.11" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-11-13 · 181M tokens</title></rect>
+    <rect x="785.11" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-11-14 · 202M tokens</title></rect>
+    <rect x="785.11" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-11-15 · 85.9M tokens</title></rect>
+    <rect x="800.26" y="73" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-11-16 · 387M tokens</title></rect>
+    <rect x="800.26" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-11-17 · 453M tokens</title></rect>
+    <rect x="800.26" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-11-18 · 16.9M tokens</title></rect>
+    <rect x="800.26" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-11-19 · 1.9M tokens</title></rect>
+    <rect x="800.26" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-11-20 · 72M tokens</title></rect>
+    <rect x="800.26" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-11-21 · 10.4M tokens</title></rect>
+    <rect x="800.26" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-11-22 · 5.94K tokens</title></rect>
+    <rect x="815.41" y="73" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-11-23 · 50.8M tokens</title></rect>
+    <rect x="815.41" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-11-24 · 50M tokens</title></rect>
+    <rect x="815.41" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-11-25 · 6.45M tokens</title></rect>
+    <rect x="815.41" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-11-26 · 21M tokens</title></rect>
+    <rect x="815.41" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-11-27 · 9.89M tokens</title></rect>
+    <rect x="815.41" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-11-28 · 16.8M tokens</title></rect>
+    <rect x="815.41" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-11-29 · 239M tokens</title></rect>
+    <rect x="830.55" y="73" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-11-30 · 20M tokens</title></rect>
+    <rect x="830.55" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-12-01 · 23.8M tokens</title></rect>
+    <rect x="830.55" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"><title>2026-12-02 · 无用量</title></rect>
+    <rect x="830.55" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-12-03 · 44.6M tokens</title></rect>
+    <rect x="830.55" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-12-04 · 12.9M tokens</title></rect>
+    <rect x="830.55" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-12-05 · 553M tokens</title></rect>
+    <rect x="830.55" y="163.89" width="12.3" height="12.3" rx="2.83" fill="#a5b4fc"><title>2026-12-06 · 205M tokens</title></rect>
+    <rect x="845.7" y="73" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-12-07 · 145M tokens</title></rect>
+    <rect x="845.7" y="88.15" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-12-08 · 105M tokens</title></rect>
+    <rect x="845.7" y="103.3" width="12.3" height="12.3" rx="2.83" fill="#7c88be"><title>2026-12-09 · 98.1M tokens</title></rect>
+    <rect x="845.7" y="118.44" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-12-10 · 27.5M tokens</title></rect>
+    <rect x="845.7" y="133.59" width="12.3" height="12.3" rx="2.83" fill="#59638a"><title>2026-12-11 · 24.5M tokens</title></rect>
+    <rect x="845.7" y="148.74" width="12.3" height="12.3" rx="2.83" fill="#39415a"><title>2026-12-12 · 3.54M tokens</title></rect>
+  </g>
+  <text x="58" y="196.19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#656d76">2026-12-12 19:20 UTC+8</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#656d76">
+    <text x="776.3" y="196.19" text-anchor="end">少</text>
+    <rect x="782.3" y="187.99" width="9.5" height="9.5" rx="2.2" fill="#1b212c" stroke="rgba(255,255,255,0.03)" stroke-width="0.6"/>
+    <rect x="794.6" y="187.99" width="9.5" height="9.5" rx="2.2" fill="#39415a"/>
+    <rect x="806.9" y="187.99" width="9.5" height="9.5" rx="2.2" fill="#59638a"/>
+    <rect x="819.2" y="187.99" width="9.5" height="9.5" rx="2.2" fill="#7c88be"/>
+    <rect x="831.5" y="187.99" width="9.5" height="9.5" rx="2.2" fill="#a5b4fc"/>
+    <text x="858" y="196.19" text-anchor="end">多</text>
+  </g>
+  <line x1="22" y1="207.19" x2="858" y2="207.19" stroke="#21262d" stroke-width="1"/>
+  <text x="22" y="227.19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#656d76">近 7 天</text>
+  <g>
+    <title>gemini-4-neon · 297M tokens (48.6%)</title>
+    <rect x="68" y="220.59" width="6" height="6" rx="1.8" fill="#a5b4fc"/>
+    <text x="80" y="227.19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="500" fill="#f0f6fc">gemini-4-neon</text>
+    <text x="312.67" y="227.19" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#8b949e">297M</text>
+    <rect x="68" y="233.69" width="244.67" height="3" rx="1.5" fill="#1b212c"/>
+    <rect x="68" y="233.69" width="119.03" height="3" rx="1.5" fill="#a5b4fc"/>
+  </g>
+  <g>
+    <title>deepseek-v4-flash-official-max · 130M tokens (21.3%)</title>
+    <rect x="340.67" y="220.59" width="6" height="6" rx="1.8" fill="#7c88be"/>
+    <text x="352.67" y="227.19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="500" fill="#f0f6fc">deepseek-v4-flash-official-max</text>
+    <text x="585.33" y="227.19" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#8b949e">130M</text>
+    <rect x="340.67" y="233.69" width="244.67" height="3" rx="1.5" fill="#1b212c"/>
+    <rect x="340.67" y="233.69" width="51.99" height="3" rx="1.5" fill="#7c88be"/>
+  </g>
+  <g>
+    <title>minimax-m4-max · 84.2M tokens (13.8%)</title>
+    <rect x="613.33" y="220.59" width="6" height="6" rx="1.8" fill="#59638a"/>
+    <text x="625.33" y="227.19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="500" fill="#f0f6fc">minimax-m4-max</text>
+    <text x="858" y="227.19" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#8b949e">84.2M</text>
+    <rect x="613.33" y="233.69" width="244.67" height="3" rx="1.5" fill="#1b212c"/>
+    <rect x="613.33" y="233.69" width="33.78" height="3" rx="1.5" fill="#59638a"/>
+  </g>
+</svg>
